@@ -1,0 +1,55 @@
+# Node modules
+node_modules/
+
+# Expo build files
+.expo/
+.expo-shared/
+
+# React Native/Expo specific
+*.log
+*.lock
+*.swp
+*.swo
+dist/
+build/
+
+# Environment variables
+.env
+.env.local
+
+# Firebase/Google service files (e.g., Google Services config for Firebase)
+google-services.json
+
+# Sensitive configuration files
+conferenceNotifications.json
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# IDE/editor files (VSCode, JetBrains, etc.)
+.vscode/
+.idea/
+
+# OS-specific files (macOS, Windows)
+.DS_Store
+Thumbs.db
+
+# Other build artifacts
+build/
+
+# Expo caching (can be recreated from project)
+.expo/
+
+# Expo bundling caches
+/ios/Pods/
+/ios/build/
+/android/.gradle/
+/android/app/build/
+
+# Yarn v2 (Berry) cache
+.yarn/cache/
+
+# Optional JetBrains IDE files
+/.idea/

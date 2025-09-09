@@ -1,0 +1,49 @@
+{
+  "expo": {
+    "name": "Conference",
+    "slug": "Conference",
+    "scheme": "Conference",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logowhite.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/appLogo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#008080",
+      "height": 120,
+      "width": 120
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/appLogo.png",
+        "backgroundColor": "#ffffff"
+      },
+      "package": "com.siddhant_yadav.Conference",
+      "googleServicesFile":"./google-services.json"
+    },
+    "web": {
+      "favicon": "./assets/appLogo.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router"
+    ],
+    "extra": {
+      "router": {
+        "origin": false
+      },
+      "eas": {
+        "projectId": "abb181c5-7649-4a06-bcd9-c475f59fb942"
+      }
+    },
+    "platforms": ["ios", "android", "web"],
+    "authSession": {
+      "googleClientId": "1075043114399-moia3ot1tho98bhcauii6asqik1fim8m.apps.googleusercontent.com"
+    }
+  }
+}
